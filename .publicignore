@@ -1,0 +1,30 @@
+# 除外したいファイル
+
+# Unity 生成ファイル・フォルダ
+Library/
+Temp/
+Logs/
+obj/
+UserSettings/
+UIElementsSchema/
+BuildProfiles/
+
+# IDE 設定ファイル
+.vs/
+.idea/
+.vscode/
+*.csproj
+*.sln
+
+# ローカル生成ファイル
+*.log
+*.cache
+
+# 商用プラグイン
+Assets/Wingman
+Assets/Plugins/Demigant/DOTweenPro
+Assets/Plugins/Demigant/DOTweenPro Examples
+ProjectSettings/ProjectExtensions.asset
+
+# Packages フォルダ（manifest.json のみ保持）
+Packages/

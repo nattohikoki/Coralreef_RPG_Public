@@ -1,0 +1,2756 @@
+fileFormatVersion: 2
+guid: 61fdd60d359e06a4c8245bff6f3093bd
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 1592403278498642576
+    second: Cr_battleGrid_0
+  - first:
+      213: -402665020083605755
+    second: Cr_battleGrid_1
+  - first:
+      213: -1185296860505931861
+    second: Cr_battleGrid_2
+  - first:
+      213: -5534194950211372212
+    second: Cr_battleGrid_3
+  - first:
+      213: -3487484747833960134
+    second: Cr_battleGrid_4
+  - first:
+      213: 370743083552886361
+    second: Cr_battleGrid_5
+  - first:
+      213: -7287829762562589845
+    second: Cr_battleGrid_6
+  - first:
+      213: 2305694096601435587
+    second: Cr_battleGrid_7
+  - first:
+      213: -8353400866091309857
+    second: Cr_battleGrid_8
+  - first:
+      213: 5373618755073098950
+    second: Cr_battleGrid_9
+  - first:
+      213: 9185602864252156223
+    second: Cr_battleGrid_10
+  - first:
+      213: 8083931521417450153
+    second: Cr_battleGrid_11
+  - first:
+      213: -7447800581949449728
+    second: Cr_battleGrid_12
+  - first:
+      213: -5143075661660757724
+    second: Cr_battleGrid_13
+  - first:
+      213: -705130961072619028
+    second: Cr_battleGrid_14
+  - first:
+      213: 5345241527154631087
+    second: Cr_battleGrid_15
+  - first:
+      213: -4859213087420925616
+    second: Cr_battleGrid_16
+  - first:
+      213: 8785379016184659696
+    second: Cr_battleGrid_17
+  - first:
+      213: -8007977649927796741
+    second: Cr_battleGrid_18
+  - first:
+      213: -3299518905155261279
+    second: Cr_battleGrid_19
+  - first:
+      213: 3295291827775504450
+    second: Cr_battleGrid_20
+  - first:
+      213: 5954501816895113474
+    second: Cr_battleGrid_21
+  - first:
+      213: -5616628144318856086
+    second: Cr_battleGrid_22
+  - first:
+      213: -252997665599404018
+    second: Cr_battleGrid_23
+  - first:
+      213: 6872395548762669111
+    second: Cr_battleGrid_24
+  - first:
+      213: 1953322970705371447
+    second: Cr_battleGrid_25
+  - first:
+      213: -3257826567970808003
+    second: Cr_battleGrid_26
+  - first:
+      213: -7116133052611486014
+    second: Cr_battleGrid_27
+  - first:
+      213: 48470806725878542
+    second: Cr_battleGrid_28
+  - first:
+      213: 5446033169975301008
+    second: Cr_battleGrid_29
+  - first:
+      213: 7533939310194215648
+    second: Cr_battleGrid_30
+  - first:
+      213: -703482583939807111
+    second: Cr_battleGrid_31
+  - first:
+      213: -7944044094464357293
+    second: Cr_battleGrid_32
+  - first:
+      213: -1260298187984708136
+    second: Cr_battleGrid_33
+  - first:
+      213: -8678957896218967789
+    second: Cr_battleGrid_34
+  - first:
+      213: -2389728220344028179
+    second: Cr_battleGrid_35
+  - first:
+      213: 6375103862228749311
+    second: Cr_battleGrid_36
+  - first:
+      213: -5690621906171512188
+    second: Cr_battleGrid_37
+  - first:
+      213: -3883212909847856055
+    second: Cr_battleGrid_38
+  - first:
+      213: 8374386432764140180
+    second: Cr_battleGrid_39
+  - first:
+      213: -4452089973444642980
+    second: Cr_battleGrid_40
+  - first:
+      213: 7166139080993941477
+    second: Cr_battleGrid_41
+  - first:
+      213: 6002505663215600601
+    second: Cr_battleGrid_42
+  - first:
+      213: 260695753842992857
+    second: Cr_battleGrid_43
+  - first:
+      213: 5703847521379992957
+    second: Cr_battleGrid_44
+  - first:
+      213: -2832626760174024559
+    second: Cr_battleGrid_45
+  - first:
+      213: 4326121066287124946
+    second: Cr_battleGrid_46
+  - first:
+      213: 2233237583632706463
+    second: Cr_battleGrid_47
+  - first:
+      213: -8383978612081239249
+    second: Cr_battleGrid_48
+  - first:
+      213: -1594133106208298750
+    second: Cr_battleGrid_49
+  - first:
+      213: -1172625165410686022
+    second: Cr_battleGrid_50
+  - first:
+      213: -8213259905017116674
+    second: Cr_battleGrid_51
+  - first:
+      213: 182690619485762598
+    second: Cr_battleGrid_52
+  - first:
+      213: 3889374219195849626
+    second: Cr_battleGrid_53
+  - first:
+      213: -8855161459914686601
+    second: Cr_battleGrid_54
+  - first:
+      213: -8955975123452344710
+    second: Cr_battleGrid_55
+  - first:
+      213: -2005074622389290491
+    second: Cr_battleGrid_56
+  - first:
+      213: 8072313117152963447
+    second: Cr_battleGrid_57
+  - first:
+      213: -1540217448404150202
+    second: Cr_battleGrid_58
+  - first:
+      213: -3861943166896233718
+    second: Cr_battleGrid_59
+  - first:
+      213: 4992537903823325041
+    second: Cr_battleGrid_60
+  - first:
+      213: 7072053868656248084
+    second: Cr_battleGrid_61
+  - first:
+      213: -3278077944842529744
+    second: Cr_battleGrid_62
+  - first:
+      213: -8357974259686336280
+    second: Cr_battleGrid_63
+  - first:
+      213: 4076379200510589647
+    second: Cr_battleGrid_64
+  - first:
+      213: 2693176193607833786
+    second: Cr_battleGrid_65
+  - first:
+      213: 4828877342777831639
+    second: Cr_battleGrid_66
+  - first:
+      213: -4909698696272187037
+    second: Cr_battleGrid_67
+  - first:
+      213: -7387274501860040869
+    second: Cr_battleGrid_68
+  - first:
+      213: 7602708024736063989
+    second: Cr_battleGrid_69
+  - first:
+      213: 5531595053332594091
+    second: Cr_battleGrid_70
+  - first:
+      213: -4727202604644531752
+    second: Cr_battleGrid_71
+  - first:
+      213: -9034430038549419708
+    second: Cr_battleGrid_72
+  - first:
+      213: 8373747006150908839
+    second: Cr_battleGrid_73
+  - first:
+      213: -8982089483187736971
+    second: Cr_battleGrid_74
+  - first:
+      213: -443884808113622828
+    second: Cr_battleGrid_75
+  - first:
+      213: 7429805752352266217
+    second: Cr_battleGrid_76
+  - first:
+      213: -7410230826167269805
+    second: Cr_battleGrid_77
+  - first:
+      213: 734506933381670353
+    second: Cr_battleGrid_78
+  - first:
+      213: 1388595025299951703
+    second: Cr_battleGrid_79
+  - first:
+      213: -6636049202293884542
+    second: Cr_battleGrid_80
+  - first:
+      213: -6853045655326403551
+    second: Cr_battleGrid_81
+  - first:
+      213: 3810951765623170168
+    second: Cr_battleGrid_82
+  - first:
+      213: -8451966833230448978
+    second: Cr_battleGrid_83
+  - first:
+      213: 3795079581819472579
+    second: Cr_battleGrid_84
+  - first:
+      213: -4649932040033376735
+    second: Cr_battleGrid_85
+  - first:
+      213: 7908980694984366026
+    second: Cr_battleGrid_86
+  - first:
+      213: -7968417742658562016
+    second: Cr_battleGrid_87
+  - first:
+      213: -8587728696008403586
+    second: Cr_battleGrid_88
+  - first:
+      213: 8864409025129575569
+    second: Cr_battleGrid_89
+  - first:
+      213: 3449695783467270395
+    second: Cr_battleGrid_90
+  - first:
+      213: -4276556894974688773
+    second: Cr_battleGrid_91
+  - first:
+      213: -6831194524946824519
+    second: Cr_battleGrid_92
+  - first:
+      213: 5319217070632157661
+    second: Cr_battleGrid_93
+  - first:
+      213: -1739248627338953334
+    second: Cr_battleGrid_94
+  - first:
+      213: 569730896828618441
+    second: Cr_battleGrid_95
+  - first:
+      213: -645140888746297556
+    second: Cr_battleGrid_96
+  - first:
+      213: 1157108911178875977
+    second: Cr_battleGrid_97
+  - first:
+      213: 8187724051974817791
+    second: Cr_battleGrid_98
+  - first:
+      213: -3098266877407355890
+    second: Cr_battleGrid_99
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: VisionOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Cr_battleGrid_0
+      rect:
+        serializedVersion: 2
+        x: 470
+        y: 981
+        width: 28
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09a341a485a591610800000000000000
+      internalID: 1592403278498642576
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cr_battleGrid_1
+      rect:
+        serializedVersion: 2
+        x: 712
+        y: 981
+        width: 29
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50fe0723c42796af0800000000000000
+      internalID: -402665020083605755
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cr_battleGrid_2
+      rect:
+        serializedVersion: 2
+        x: 744
+        y: 981
+        width: 28
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: baf782c09cafc8fe0800000000000000
+      internalID: -1185296860505931861
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cr_battleGrid_3
+      rect:
+        serializedVersion: 2
+        x: 986
+        y: 981
+        width: 29
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4bf3e2a3079233b0800000000000000
+      internalID: -5534194950211372212
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cr_battleGrid_4
+      rect:
+        serializedVersion: 2
+        x: 1019
+        y: 981
+        width: 28
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3993cd6917f99fc0800000000000000
+      internalID: -3487484747833960134
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cr_battleGrid_5
+      rect:
+        serializedVersion: 2
+        x: 1261
+        y: 981
+        width: 29
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95e4a16ced4252500800000000000000
+      internalID: 370743083552886361
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cr_battleGrid_6
+      rect:
+        serializedVersion: 2
+        x: 1293
+        y: 981
+        width: 28
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6bffea817d6cda90800000000000000
+      internalID: -7287829762562589845
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cr_battleGrid_7
+      rect:
+        serializedVersion: 2
+        x: 1535
+        y: 981
+        width: 29
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3cdc4a490987fff10800000000000000
+      internalID: 2305694096601435587
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cr_battleGrid_8
+      rect:
+        serializedVersion: 2
+        x: 1566
+        y: 981
+        width: 28
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd4ef26ab22c21c80800000000000000
+      internalID: -8353400866091309857
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cr_battleGrid_9
+      rect:
+        serializedVersion: 2
+        x: 1808
+        y: 981
+        width: 29
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c4428e79cde29a40800000000000000
+      internalID: 5373618755073098950
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cr_battleGrid_10
+      rect:
+        serializedVersion: 2
+        x: 475
+        y: 817
+        width: 26
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f397f8b3321d97f70800000000000000
+      internalID: 9185602864252156223
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cr_battleGrid_11
+      rect:
+        serializedVersion: 2
+        x: 716
+        y: 816
+        width: 24
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a29ba263e4ef2070800000000000000
+      internalID: 8083931521417450153
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cr_battleGrid_12
+      rect:
+        serializedVersion: 2
+        x: 749
+        y: 817
+        width: 26
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00a94f2b4d814a890800000000000000
+      internalID: -7447800581949449728
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cr_battleGrid_13
+      rect:
+        serializedVersion: 2
+        x: 990
+        y: 816
+        width: 24
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 421e0c55fef10a8b0800000000000000
+      internalID: -5143075661660757724
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cr_battleGrid_14
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 817
+        width: 26
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce10329702fd636f0800000000000000
+      internalID: -705130961072619028
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cr_battleGrid_15
+      rect:
+        serializedVersion: 2
+        x: 1265
+        y: 816
+        width: 24
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa1e7b049dc1e2a40800000000000000
+      internalID: 5345241527154631087
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cr_battleGrid_16
+      rect:
+        serializedVersion: 2
+        x: 1298
+        y: 817
+        width: 26
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 059b854317b909cb0800000000000000
+      internalID: -4859213087420925616
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cr_battleGrid_17
+      rect:
+        serializedVersion: 2
+        x: 1539
+        y: 816
+        width: 24
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0fe7bd41bafebe970800000000000000
+      internalID: 8785379016184659696
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cr_battleGrid_18
+      rect:
+        serializedVersion: 2
+        x: 1571
+        y: 817
+        width: 26
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf749c661c2fdd090800000000000000
+      internalID: -8007977649927796741
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cr_battleGrid_19
+      rect:
+        serializedVersion: 2
+        x: 1812
+        y: 816
+        width: 24
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ace8809901c532d0800000000000000
+      internalID: -3299518905155261279
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cr_battleGrid_20
+      rect:
+        serializedVersion: 2
+        x: 472
+        y: 786
+        width: 28
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2408ec9457a3bbd20800000000000000
+      internalID: 3295291827775504450
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cr_battleGrid_21
+      rect:
+        serializedVersion: 2
+        x: 714
+        y: 786
+        width: 29
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 209837aaad3a2a250800000000000000
+      internalID: 5954501816895113474
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cr_battleGrid_22
+      rect:
+        serializedVersion: 2
+        x: 746
+        y: 786
+        width: 28
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a64c96ef57abd02b0800000000000000
+      internalID: -5616628144318856086
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cr_battleGrid_23
+      rect:
+        serializedVersion: 2
+        x: 988
+        y: 786
+        width: 29
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e08c1fca6fb2d7cf0800000000000000
+      internalID: -252997665599404018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cr_battleGrid_24
+      rect:
+        serializedVersion: 2
+        x: 1021
+        y: 786
+        width: 28
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73089ff0757af5f50800000000000000
+      internalID: 6872395548762669111
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cr_battleGrid_25
+      rect:
+        serializedVersion: 2
+        x: 1263
+        y: 786
+        width: 29
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 731218884e89b1b10800000000000000
+      internalID: 1953322970705371447
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cr_battleGrid_26
+      rect:
+        serializedVersion: 2
+        x: 1295
+        y: 786
+        width: 28
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3f15444fffd9c2d0800000000000000
+      internalID: -3257826567970808003
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cr_battleGrid_27
+      rect:
+        serializedVersion: 2
+        x: 1537
+        y: 786
+        width: 29
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ce1da801ba6e3d90800000000000000
+      internalID: -7116133052611486014
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cr_battleGrid_28
+      rect:
+        serializedVersion: 2
+        x: 1568
+        y: 786
+        width: 28
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e036fd021f33ca000800000000000000
+      internalID: 48470806725878542
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cr_battleGrid_29
+      rect:
+        serializedVersion: 2
+        x: 1810
+        y: 786
+        width: 29
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0935f535052349b40800000000000000
+      internalID: 5446033169975301008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cr_battleGrid_30
+      rect:
+        serializedVersion: 2
+        x: 477
+        y: 622
+        width: 26
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ea4a77d2eded8860800000000000000
+      internalID: 7533939310194215648
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cr_battleGrid_31
+      rect:
+        serializedVersion: 2
+        x: 718
+        y: 621
+        width: 24
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 978089e215abc36f0800000000000000
+      internalID: -703482583939807111
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cr_battleGrid_32
+      rect:
+        serializedVersion: 2
+        x: 751
+        y: 622
+        width: 26
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35c89654cf511c190800000000000000
+      internalID: -7944044094464357293
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cr_battleGrid_33
+      rect:
+        serializedVersion: 2
+        x: 992
+        y: 621
+        width: 24
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8dd5a12b975828ee0800000000000000
+      internalID: -1260298187984708136
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cr_battleGrid_34
+      rect:
+        serializedVersion: 2
+        x: 1026
+        y: 622
+        width: 26
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3110c47c6c52e8780800000000000000
+      internalID: -8678957896218967789
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cr_battleGrid_35
+      rect:
+        serializedVersion: 2
+        x: 1267
+        y: 621
+        width: 24
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de3faac48daf5ded0800000000000000
+      internalID: -2389728220344028179
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cr_battleGrid_36
+      rect:
+        serializedVersion: 2
+        x: 1300
+        y: 622
+        width: 26
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ffb8d5a9f2be87850800000000000000
+      internalID: 6375103862228749311
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cr_battleGrid_37
+      rect:
+        serializedVersion: 2
+        x: 1541
+        y: 621
+        width: 24
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48a379bc689d601b0800000000000000
+      internalID: -5690621906171512188
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cr_battleGrid_38
+      rect:
+        serializedVersion: 2
+        x: 1573
+        y: 622
+        width: 26
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94cbe41ce6e0c1ac0800000000000000
+      internalID: -3883212909847856055
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cr_battleGrid_39
+      rect:
+        serializedVersion: 2
+        x: 1814
+        y: 621
+        width: 24
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49ad1c8571cc73470800000000000000
+      internalID: 8374386432764140180
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cr_battleGrid_40
+      rect:
+        serializedVersion: 2
+        x: 473
+        y: 593
+        width: 28
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c57f0c0e1cff632c0800000000000000
+      internalID: -4452089973444642980
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cr_battleGrid_41
+      rect:
+        serializedVersion: 2
+        x: 715
+        y: 593
+        width: 29
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e720bdb68d337360800000000000000
+      internalID: 7166139080993941477
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cr_battleGrid_42
+      rect:
+        serializedVersion: 2
+        x: 747
+        y: 593
+        width: 28
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d38c3a191f2d4350800000000000000
+      internalID: 6002505663215600601
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cr_battleGrid_43
+      rect:
+        serializedVersion: 2
+        x: 989
+        y: 593
+        width: 29
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d6a34a286d2e9300800000000000000
+      internalID: 260695753842992857
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cr_battleGrid_44
+      rect:
+        serializedVersion: 2
+        x: 1022
+        y: 593
+        width: 28
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d75c8d4b913282f40800000000000000
+      internalID: 5703847521379992957
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cr_battleGrid_45
+      rect:
+        serializedVersion: 2
+        x: 1264
+        y: 593
+        width: 29
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 198cf8238fc70b8d0800000000000000
+      internalID: -2832626760174024559
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cr_battleGrid_46
+      rect:
+        serializedVersion: 2
+        x: 1296
+        y: 593
+        width: 28
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d1d0636038790c30800000000000000
+      internalID: 4326121066287124946
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cr_battleGrid_47
+      rect:
+        serializedVersion: 2
+        x: 1538
+        y: 593
+        width: 29
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9baa7700cd0efe10800000000000000
+      internalID: 2233237583632706463
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cr_battleGrid_48
+      rect:
+        serializedVersion: 2
+        x: 1569
+        y: 593
+        width: 28
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2bdc6e5fdf16ab80800000000000000
+      internalID: -8383978612081239249
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cr_battleGrid_49
+      rect:
+        serializedVersion: 2
+        x: 1811
+        y: 593
+        width: 29
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 209a3cfc26080e9e0800000000000000
+      internalID: -1594133106208298750
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cr_battleGrid_50
+      rect:
+        serializedVersion: 2
+        x: 478
+        y: 429
+        width: 26
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: abb2309ff9ff9bfe0800000000000000
+      internalID: -1172625165410686022
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cr_battleGrid_51
+      rect:
+        serializedVersion: 2
+        x: 719
+        y: 428
+        width: 24
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef70f71d1a3a40e80800000000000000
+      internalID: -8213259905017116674
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cr_battleGrid_52
+      rect:
+        serializedVersion: 2
+        x: 752
+        y: 429
+        width: 26
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 624be36862c098200800000000000000
+      internalID: 182690619485762598
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cr_battleGrid_53
+      rect:
+        serializedVersion: 2
+        x: 993
+        y: 428
+        width: 24
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9b1bbdde35d9f530800000000000000
+      internalID: 3889374219195849626
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cr_battleGrid_54
+      rect:
+        serializedVersion: 2
+        x: 1027
+        y: 429
+        width: 26
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77f3e01a1952c1580800000000000000
+      internalID: -8855161459914686601
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cr_battleGrid_55
+      rect:
+        serializedVersion: 2
+        x: 1268
+        y: 428
+        width: 24
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a764365731cf5b380800000000000000
+      internalID: -8955975123452344710
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cr_battleGrid_56
+      rect:
+        serializedVersion: 2
+        x: 1301
+        y: 429
+        width: 26
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50af558114b8c24e0800000000000000
+      internalID: -2005074622389290491
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cr_battleGrid_57
+      rect:
+        serializedVersion: 2
+        x: 1542
+        y: 428
+        width: 24
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77be0a7d20e960070800000000000000
+      internalID: 8072313117152963447
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cr_battleGrid_58
+      rect:
+        serializedVersion: 2
+        x: 1574
+        y: 429
+        width: 26
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 648130f146c00aae0800000000000000
+      internalID: -1540217448404150202
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cr_battleGrid_59
+      rect:
+        serializedVersion: 2
+        x: 1815
+        y: 428
+        width: 24
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a032762b62f976ac0800000000000000
+      internalID: -3861943166896233718
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cr_battleGrid_60
+      rect:
+        serializedVersion: 2
+        x: 473
+        y: 400
+        width: 28
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 177001d95ce094540800000000000000
+      internalID: 4992537903823325041
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cr_battleGrid_61
+      rect:
+        serializedVersion: 2
+        x: 715
+        y: 400
+        width: 29
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 415cea1368bf42260800000000000000
+      internalID: 7072053868656248084
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cr_battleGrid_62
+      rect:
+        serializedVersion: 2
+        x: 747
+        y: 400
+        width: 28
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0345e972a7de182d0800000000000000
+      internalID: -3278077944842529744
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cr_battleGrid_63
+      rect:
+        serializedVersion: 2
+        x: 989
+        y: 400
+        width: 29
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e8998971b2820c80800000000000000
+      internalID: -8357974259686336280
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cr_battleGrid_64
+      rect:
+        serializedVersion: 2
+        x: 1022
+        y: 400
+        width: 28
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fca79380945329830800000000000000
+      internalID: 4076379200510589647
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cr_battleGrid_65
+      rect:
+        serializedVersion: 2
+        x: 1264
+        y: 400
+        width: 29
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab89881aa75106520800000000000000
+      internalID: 2693176193607833786
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cr_battleGrid_66
+      rect:
+        serializedVersion: 2
+        x: 1296
+        y: 400
+        width: 28
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d07438db5e930340800000000000000
+      internalID: 4828877342777831639
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cr_battleGrid_67
+      rect:
+        serializedVersion: 2
+        x: 1538
+        y: 400
+        width: 29
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3617f766c0f3ddbb0800000000000000
+      internalID: -4909698696272187037
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cr_battleGrid_68
+      rect:
+        serializedVersion: 2
+        x: 1569
+        y: 400
+        width: 28
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5fd452eaf02b7990800000000000000
+      internalID: -7387274501860040869
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cr_battleGrid_69
+      rect:
+        serializedVersion: 2
+        x: 1811
+        y: 400
+        width: 29
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f1a769eaae328960800000000000000
+      internalID: 7602708024736063989
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cr_battleGrid_70
+      rect:
+        serializedVersion: 2
+        x: 478
+        y: 236
+        width: 26
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bad7233b46c24cc40800000000000000
+      internalID: 5531595053332594091
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cr_battleGrid_71
+      rect:
+        serializedVersion: 2
+        x: 719
+        y: 235
+        width: 24
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d18cd0e64a956eb0800000000000000
+      internalID: -4727202604644531752
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cr_battleGrid_72
+      rect:
+        serializedVersion: 2
+        x: 752
+        y: 236
+        width: 26
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 449a4241fb14f9280800000000000000
+      internalID: -9034430038549419708
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cr_battleGrid_73
+      rect:
+        serializedVersion: 2
+        x: 993
+        y: 235
+        width: 24
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ab9d9c3986853470800000000000000
+      internalID: 8373747006150908839
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cr_battleGrid_74
+      rect:
+        serializedVersion: 2
+        x: 1027
+        y: 236
+        width: 26
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57ea2d54435395380800000000000000
+      internalID: -8982089483187736971
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cr_battleGrid_75
+      rect:
+        serializedVersion: 2
+        x: 1268
+        y: 235
+        width: 24
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d0f13b6e1107d9f0800000000000000
+      internalID: -443884808113622828
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cr_battleGrid_76
+      rect:
+        serializedVersion: 2
+        x: 1301
+        y: 236
+        width: 26
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e75c1b87f8fb1760800000000000000
+      internalID: 7429805752352266217
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cr_battleGrid_77
+      rect:
+        serializedVersion: 2
+        x: 1542
+        y: 235
+        width: 24
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35686ae1352992990800000000000000
+      internalID: -7410230826167269805
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cr_battleGrid_78
+      rect:
+        serializedVersion: 2
+        x: 1574
+        y: 236
+        width: 26
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d5a6411a2e713a00800000000000000
+      internalID: 734506933381670353
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cr_battleGrid_79
+      rect:
+        serializedVersion: 2
+        x: 1815
+        y: 235
+        width: 24
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 750d0e381d7454310800000000000000
+      internalID: 1388595025299951703
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cr_battleGrid_80
+      rect:
+        serializedVersion: 2
+        x: 473
+        y: 208
+        width: 28
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2893249e86408e3a0800000000000000
+      internalID: -6636049202293884542
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cr_battleGrid_81
+      rect:
+        serializedVersion: 2
+        x: 715
+        y: 208
+        width: 29
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1245cb4194715e0a0800000000000000
+      internalID: -6853045655326403551
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cr_battleGrid_82
+      rect:
+        serializedVersion: 2
+        x: 747
+        y: 208
+        width: 28
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 874ed16807833e430800000000000000
+      internalID: 3810951765623170168
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cr_battleGrid_83
+      rect:
+        serializedVersion: 2
+        x: 989
+        y: 208
+        width: 29
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea67ae312f494ba80800000000000000
+      internalID: -8451966833230448978
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cr_battleGrid_84
+      rect:
+        serializedVersion: 2
+        x: 1022
+        y: 208
+        width: 28
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ca00b0c5c4daa430800000000000000
+      internalID: 3795079581819472579
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cr_battleGrid_85
+      rect:
+        serializedVersion: 2
+        x: 1264
+        y: 208
+        width: 29
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1266a1c227f187fb0800000000000000
+      internalID: -4649932040033376735
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cr_battleGrid_86
+      rect:
+        serializedVersion: 2
+        x: 1296
+        y: 208
+        width: 28
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac717fbd90852cd60800000000000000
+      internalID: 7908980694984366026
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cr_battleGrid_87
+      rect:
+        serializedVersion: 2
+        x: 1538
+        y: 208
+        width: 29
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0289ae2184e7a6190800000000000000
+      internalID: -7968417742658562016
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cr_battleGrid_88
+      rect:
+        serializedVersion: 2
+        x: 1569
+        y: 208
+        width: 28
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e759dfe204242d880800000000000000
+      internalID: -8587728696008403586
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cr_battleGrid_89
+      rect:
+        serializedVersion: 2
+        x: 1811
+        y: 208
+        width: 29
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1947d9eea05b40b70800000000000000
+      internalID: 8864409025129575569
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cr_battleGrid_90
+      rect:
+        serializedVersion: 2
+        x: 478
+        y: 44
+        width: 26
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf0cabca908cfdf20800000000000000
+      internalID: 3449695783467270395
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cr_battleGrid_91
+      rect:
+        serializedVersion: 2
+        x: 719
+        y: 43
+        width: 24
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf14945892e96a4c0800000000000000
+      internalID: -4276556894974688773
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cr_battleGrid_92
+      rect:
+        serializedVersion: 2
+        x: 752
+        y: 44
+        width: 26
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b283f4d5c8b231a0800000000000000
+      internalID: -6831194524946824519
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cr_battleGrid_93
+      rect:
+        serializedVersion: 2
+        x: 993
+        y: 43
+        width: 24
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd1493a4eb7a1d940800000000000000
+      internalID: 5319217070632157661
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cr_battleGrid_94
+      rect:
+        serializedVersion: 2
+        x: 1027
+        y: 44
+        width: 26
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8d306f9692fcd7e0800000000000000
+      internalID: -1739248627338953334
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cr_battleGrid_95
+      rect:
+        serializedVersion: 2
+        x: 1268
+        y: 43
+        width: 24
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c6d80b6b3718e700800000000000000
+      internalID: 569730896828618441
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cr_battleGrid_96
+      rect:
+        serializedVersion: 2
+        x: 1301
+        y: 44
+        width: 26
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c277230a7cffb07f0800000000000000
+      internalID: -645140888746297556
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cr_battleGrid_97
+      rect:
+        serializedVersion: 2
+        x: 1542
+        y: 43
+        width: 24
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94481419c60ee0010800000000000000
+      internalID: 1157108911178875977
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cr_battleGrid_98
+      rect:
+        serializedVersion: 2
+        x: 1574
+        y: 44
+        width: 26
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff781e415a3a0a170800000000000000
+      internalID: 8187724051974817791
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cr_battleGrid_99
+      rect:
+        serializedVersion: 2
+        x: 1815
+        y: 43
+        width: 24
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0c96c8b0beb005d0800000000000000
+      internalID: -3098266877407355890
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Cr_battleGrid_0: 1592403278498642576
+      Cr_battleGrid_1: -402665020083605755
+      Cr_battleGrid_10: 9185602864252156223
+      Cr_battleGrid_11: 8083931521417450153
+      Cr_battleGrid_12: -7447800581949449728
+      Cr_battleGrid_13: -5143075661660757724
+      Cr_battleGrid_14: -705130961072619028
+      Cr_battleGrid_15: 5345241527154631087
+      Cr_battleGrid_16: -4859213087420925616
+      Cr_battleGrid_17: 8785379016184659696
+      Cr_battleGrid_18: -8007977649927796741
+      Cr_battleGrid_19: -3299518905155261279
+      Cr_battleGrid_2: -1185296860505931861
+      Cr_battleGrid_20: 3295291827775504450
+      Cr_battleGrid_21: 5954501816895113474
+      Cr_battleGrid_22: -5616628144318856086
+      Cr_battleGrid_23: -252997665599404018
+      Cr_battleGrid_24: 6872395548762669111
+      Cr_battleGrid_25: 1953322970705371447
+      Cr_battleGrid_26: -3257826567970808003
+      Cr_battleGrid_27: -7116133052611486014
+      Cr_battleGrid_28: 48470806725878542
+      Cr_battleGrid_29: 5446033169975301008
+      Cr_battleGrid_3: -5534194950211372212
+      Cr_battleGrid_30: 7533939310194215648
+      Cr_battleGrid_31: -703482583939807111
+      Cr_battleGrid_32: -7944044094464357293
+      Cr_battleGrid_33: -1260298187984708136
+      Cr_battleGrid_34: -8678957896218967789
+      Cr_battleGrid_35: -2389728220344028179
+      Cr_battleGrid_36: 6375103862228749311
+      Cr_battleGrid_37: -5690621906171512188
+      Cr_battleGrid_38: -3883212909847856055
+      Cr_battleGrid_39: 8374386432764140180
+      Cr_battleGrid_4: -3487484747833960134
+      Cr_battleGrid_40: -4452089973444642980
+      Cr_battleGrid_41: 7166139080993941477
+      Cr_battleGrid_42: 6002505663215600601
+      Cr_battleGrid_43: 260695753842992857
+      Cr_battleGrid_44: 5703847521379992957
+      Cr_battleGrid_45: -2832626760174024559
+      Cr_battleGrid_46: 4326121066287124946
+      Cr_battleGrid_47: 2233237583632706463
+      Cr_battleGrid_48: -8383978612081239249
+      Cr_battleGrid_49: -1594133106208298750
+      Cr_battleGrid_5: 370743083552886361
+      Cr_battleGrid_50: -1172625165410686022
+      Cr_battleGrid_51: -8213259905017116674
+      Cr_battleGrid_52: 182690619485762598
+      Cr_battleGrid_53: 3889374219195849626
+      Cr_battleGrid_54: -8855161459914686601
+      Cr_battleGrid_55: -8955975123452344710
+      Cr_battleGrid_56: -2005074622389290491
+      Cr_battleGrid_57: 8072313117152963447
+      Cr_battleGrid_58: -1540217448404150202
+      Cr_battleGrid_59: -3861943166896233718
+      Cr_battleGrid_6: -7287829762562589845
+      Cr_battleGrid_60: 4992537903823325041
+      Cr_battleGrid_61: 7072053868656248084
+      Cr_battleGrid_62: -3278077944842529744
+      Cr_battleGrid_63: -8357974259686336280
+      Cr_battleGrid_64: 4076379200510589647
+      Cr_battleGrid_65: 2693176193607833786
+      Cr_battleGrid_66: 4828877342777831639
+      Cr_battleGrid_67: -4909698696272187037
+      Cr_battleGrid_68: -7387274501860040869
+      Cr_battleGrid_69: 7602708024736063989
+      Cr_battleGrid_7: 2305694096601435587
+      Cr_battleGrid_70: 5531595053332594091
+      Cr_battleGrid_71: -4727202604644531752
+      Cr_battleGrid_72: -9034430038549419708
+      Cr_battleGrid_73: 8373747006150908839
+      Cr_battleGrid_74: -8982089483187736971
+      Cr_battleGrid_75: -443884808113622828
+      Cr_battleGrid_76: 7429805752352266217
+      Cr_battleGrid_77: -7410230826167269805
+      Cr_battleGrid_78: 734506933381670353
+      Cr_battleGrid_79: 1388595025299951703
+      Cr_battleGrid_8: -8353400866091309857
+      Cr_battleGrid_80: -6636049202293884542
+      Cr_battleGrid_81: -6853045655326403551
+      Cr_battleGrid_82: 3810951765623170168
+      Cr_battleGrid_83: -8451966833230448978
+      Cr_battleGrid_84: 3795079581819472579
+      Cr_battleGrid_85: -4649932040033376735
+      Cr_battleGrid_86: 7908980694984366026
+      Cr_battleGrid_87: -7968417742658562016
+      Cr_battleGrid_88: -8587728696008403586
+      Cr_battleGrid_89: 8864409025129575569
+      Cr_battleGrid_9: 5373618755073098950
+      Cr_battleGrid_90: 3449695783467270395
+      Cr_battleGrid_91: -4276556894974688773
+      Cr_battleGrid_92: -6831194524946824519
+      Cr_battleGrid_93: 5319217070632157661
+      Cr_battleGrid_94: -1739248627338953334
+      Cr_battleGrid_95: 569730896828618441
+      Cr_battleGrid_96: -645140888746297556
+      Cr_battleGrid_97: 1157108911178875977
+      Cr_battleGrid_98: 8187724051974817791
+      Cr_battleGrid_99: -3098266877407355890
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

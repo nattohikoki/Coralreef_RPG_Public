@@ -1,0 +1,9 @@
+<engine:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:engine="UnityEngine.UIElements" xmlns:editor="UnityEditor.UIElements" noNamespaceSchemaLocation="../../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <Style src="project://database/Assets/_GameData_Coralreef/UIToolkit/MPStatusStyles.uss?fileID=7433441132597879392&amp;guid=1bf58b27152103843b12e5edbf5703d7&amp;type=3#MPStatusStyles" />
+    <engine:VisualElement name="StatusContainer" style="flex-grow: 1; width: 470px; height: 30px; margin-bottom: 851px; margin-top: 121px; position: relative;">
+        <engine:VisualElement name="BarContainer" style="flex-grow: 1; background-color: rgb(255, 255, 255); -unity-text-outline-color: rgb(255, 255, 255); position: relative;">
+            <engine:VisualElement name="BarFill" style="flex-grow: 1; font-size: 20px; background-color: rgb(0, 255, 61); position: relative; text-overflow: clip;" />
+            <engine:Label text="0 / 120" name="Label" style="font-size: 68px; -unity-text-align: middle-right; position: absolute; width: 450px;" />
+        </engine:VisualElement>
+    </engine:VisualElement>
+</engine:UXML>

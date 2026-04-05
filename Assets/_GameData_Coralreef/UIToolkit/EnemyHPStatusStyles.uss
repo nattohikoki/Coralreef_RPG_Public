@@ -1,0 +1,24 @@
+.StatusContainer {
+    flex-direction: column;
+    width: 470px;
+    height: 20px;
+}
+
+.BarContainer {
+}
+
+.BarFill {
+    background-color: rgb(0, 255, 13);
+}
+
+.Label {
+    position: absolute;
+    left: 0;
+    right: 0;
+    top: 0;
+    bottom: 0;
+    -unity-text-align: middle-center;
+    font-size: 68px;
+    -unity-font-style: bold;
+    text-shadow: 1px 1px 2px black;
+}

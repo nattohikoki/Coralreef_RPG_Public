@@ -1,0 +1,18 @@
+.StatusContainer{
+     flex-direction: column;
+    width: 200px;
+    height: 30px; /* 親の高さも固定する */
+}
+.BarContainer{}
+.BarFill{}
+.Label {
+    position: absolute; /* 親要素に対して絶対配置 */
+    left: 0;
+    right: 0;
+    top: 0;
+    bottom: 0;
+    -unity-text-align: middle-center; /* テキストを水平・垂直中央に配置 */
+    font-size: 14px;
+    -unity-font-style: bold;
+    text-shadow: 1px 1px 2px black; /* 視認性向上のための影 */
+    }
